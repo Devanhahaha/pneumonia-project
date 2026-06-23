@@ -1,0 +1,138 @@
+/* ---------- Section: Panduan ---------- */
+.section-panduan {
+  padding: var(--space-4xl) 0;
+  position: relative;
+}
+
+.section-panduan::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 800px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-glass-hover),
+    transparent
+  );
+}
+
+.section-panduan__header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.section-panduan__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-sm);
+}
+
+.section-panduan__title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.section-panduan__subtitle {
+  font-size: 0.95rem;
+  color: var(--text-tertiary);
+}
+
+.section-panduan__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.panduan-step {
+  position: relative;
+  padding: var(--space-xl);
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: var(--transition-base);
+}
+
+.panduan-step:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--glow-blue);
+}
+
+.panduan-step__number {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-md);
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+  border-radius: 50%;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+}
+
+.panduan-step__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.panduan-step__desc {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Connector lines between steps (desktop only) */
+.panduan-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 38px;
+  right: -18px;
+  width: 36px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-blue), transparent);
+  z-index: 1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .section-klasifikasi__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .section-panduan__steps {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+
+  .panduan-step:not(:last-child)::after {
+    display: none;
+  }
+
+  .section-panduan {
+    padding: var(--space-2xl) 0;
+  }
+}

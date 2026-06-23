@@ -1,0 +1,14 @@
+/* ============================================
+   App.css — Global App Styles & Sections
+   ============================================ */
+
+/* ---------- Main Layout ---------- */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__main {
+  flex: 1;
+}

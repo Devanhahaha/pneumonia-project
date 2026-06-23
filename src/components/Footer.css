@@ -1,0 +1,52 @@
+/* ============================================
+   Footer Component Styles
+   ============================================ */
+.footer {
+  padding: var(--space-2xl) var(--space-lg);
+  background: rgba(0, 0, 0, 0.3);
+  border-top: 1px solid var(--border-glass);
+  text-align: center;
+}
+.footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.footer__brand-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: white;
+}
+.footer__disclaimer {
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+  max-width: 600px;
+  line-height: 1.7;
+}
+.footer__divider {
+  width: 40px;
+  height: 1px;
+  background: var(--border-glass);
+}
+.footer__copyright {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+.footer__copyright span {
+  color: var(--accent-blue);
+}

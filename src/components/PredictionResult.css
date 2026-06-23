@@ -1,0 +1,170 @@
+/* ============================================
+   PredictionResult Component Styles
+   ============================================ */
+.result {
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-card);
+}
+/* ---------- Placeholder State ---------- */
+.result__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+  min-height: 320px;
+}
+.result__placeholder-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: var(--radius-lg);
+  color: var(--text-tertiary);
+  font-size: 2rem;
+  margin-bottom: var(--space-lg);
+}
+.result__placeholder-text {
+  font-size: 0.95rem;
+  color: var(--text-tertiary);
+  max-width: 260px;
+  line-height: 1.6;
+}
+/* ---------- Result Display ---------- */
+.result__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border-glass);
+}
+.result__header-icon {
+  color: var(--accent-blue);
+  font-size: 1.1rem;
+}
+.result__header-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+/* Diagnosis badge */
+.result__diagnosis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-xl);
+}
+.result__diagnosis--normal {
+  background: var(--accent-green-dim);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  box-shadow: var(--glow-green);
+}
+.result__diagnosis--pneumonia {
+  background: var(--accent-red-dim);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  box-shadow: var(--glow-red);
+}
+.result__diagnosis-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+.result__diagnosis--normal .result__diagnosis-icon {
+  color: var(--accent-green);
+}
+.result__diagnosis--pneumonia .result__diagnosis-icon {
+  color: var(--accent-red);
+}
+.result__diagnosis-label {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.result__diagnosis--normal .result__diagnosis-label {
+  color: var(--accent-green);
+}
+.result__diagnosis--pneumonia .result__diagnosis-label {
+  color: var(--accent-red);
+}
+/* Confidence bar */
+.result__confidence {
+  margin-bottom: var(--space-xl);
+}
+.result__confidence-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+.result__confidence-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.result__confidence-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.result__confidence-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+.result__confidence-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.result__confidence-fill--normal {
+  background: linear-gradient(90deg, var(--accent-green), #34d399);
+}
+.result__confidence-fill--pneumonia {
+  background: linear-gradient(90deg, var(--accent-red), #f87171);
+}
+/* Meta info */
+.result__meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-glass);
+}
+.result__meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+}
+.result__meta-icon {
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+@media (max-width: 768px) {
+  .result {
+    padding: var(--space-lg);
+  }
+  .result__placeholder {
+    min-height: 200px;
+    padding: var(--space-2xl) var(--space-md);
+  }
+  .result__diagnosis-label {
+    font-size: 1.2rem;
+  }
+}
