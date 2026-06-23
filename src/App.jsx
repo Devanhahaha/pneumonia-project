@@ -1,7 +1,7 @@
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import Footer from './components/Footer';
-import Klasifikasi from './components/klasifikasi';
+import Klasifikasi from './components/Klasifikasi';
 import Tentang from './components/Tentang';
 import Panduan from './components/Panduan';
 
